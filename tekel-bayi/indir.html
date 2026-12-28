@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tekel Bayi Simülatörü - App Store</title><meta name="description" content="Dayın tatile çıktı, dükkân sana kaldı. iPhone ve iPad'de.">
+<meta property="og:title" content="Tekel Bayi Simülatörü"><meta property="og:description" content="Dayın tatile çıktı, dükkân sana kaldı. iPhone ve iPad'de."><meta property="og:image" content="https://baestudiosgames.github.io/tekel-bayi/og.jpg">
+<meta name="theme-color" content="#241b45"><link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:28px;text-align:center;background:#241b45;color:#fff;font:18px/1.45 system-ui,-apple-system,sans-serif}
+.i{width:128px;height:128px;border-radius:28px}
+h1{font:900 34px/1.05 Impact,"Arial Narrow",sans-serif;text-transform:uppercase;color:#ffd21f}
+p{max-width:340px}
+.b{display:block;width:100%;max-width:340px;padding:18px;background:#ffd21f;color:#17112e;font-weight:800;font-size:21px;text-decoration:none}
+.s{color:#cfc6ee;font-size:15px}
+</style></head>
+<body><img class="i" src="icon.png" width="128" height="128" alt="">
+<h1>Tekel Bayi Simülatörü</h1>
+<p>Dayın tatile çıktı, dükkân sana kaldı. Müşteriler kapıda.</p>
+<a class="b" href="https://apps.apple.com/tr/app/id6847329889">App Store'da aç</a>
+<p class="s" id="n">iPhone ve iPad'de oynanır.</p>
+<a class="s" href="./">Oyunu tanı</a>
+<script>
+// Yalnızca iPhone ve iPad'de App Store'u kendiliğinden açar; öbür cihazlarda sayfa olduğu gibi kalır.
+var ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+if(ios&&!sessionStorage.getItem('acildi')){sessionStorage.setItem('acildi','1');document.getElementById('n').textContent='App Store açılıyor...';setTimeout(function(){location.href=document.querySelector('.b').href},500)}
+</script></body></html>
